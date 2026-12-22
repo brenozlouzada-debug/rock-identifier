@@ -91,7 +91,7 @@ h1,h2,h3{line-height:1.2;margin:0}
   background:#fff;font-size:.9rem;cursor:pointer;text-align:left;transition:background .12s,border-color .12s}
 .chip:hover{border-color:#bfb3a1}
 .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
-.chip[aria-pressed="true"]::after{content:"‚úì";font-weight:700}
+.chip[aria-pressed="true"]::after{content:"✓";font-weight:700}
 .sw{flex:none;width:18px;height:18px;border-radius:50%;border:1px solid rgba(0,0,0,.2)}
 .cluefoot{display:flex;gap:8px;flex-wrap:wrap}
 
@@ -177,7 +177,7 @@ summary{font-weight:700;cursor:pointer;list-style-position:outside}
 details p,details li{font-size:.93rem}
 details ul{padding-left:20px;margin:6px 0}
 .tick li{list-style:none;margin-left:-20px}
-.tick li::before{content:"‚òê ";color:var(--accent);font-weight:700}
+.tick li::before{content:"☐ ";color:var(--accent);font-weight:700}
 footer{text-align:center;color:var(--muted);font-size:.8rem;padding:8px 0 18px}
 
 /* ---------- Circle-the-rock overlay ---------- */
@@ -247,14 +247,14 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;padding:8px 0 18px}
 
   <!-- SAFETY: always visible at the top -->
   <section class="safety" role="note" aria-labelledby="safeTitle">
-    <h2 id="safeTitle">‚ö†Ô∏è Safe rock habits</h2>
+    <h2 id="safeTitle">⚠️ Safe rock habits</h2>
     <ul>
-      <li><span>üëÖ</span><div><b>Don‚Äôt lick or taste</b> rocks. Some contain harmful metals or dust.</div></li>
-      <li><span>üî®</span><div><b>Don‚Äôt hit, smash or break</b> rocks. Chips fly and edges get sharp.</div></li>
-      <li><span>üß™</span><div><b>No tests with tools</b> (knives, hammers, acids, vinegar) without a trusted adult.</div></li>
-      <li><span>üßº</span><div><b>Wash your hands</b> after handling rocks, and keep them away from your mouth and eyes.</div></li>
+      <li><span>👅</span><div><b>Don’t lick or taste</b> rocks. Some contain harmful metals or dust.</div></li>
+      <li><span>🔨</span><div><b>Don’t hit, smash or break</b> rocks. Chips fly and edges get sharp.</div></li>
+      <li><span>🧪</span><div><b>No tests with tools</b> (knives, hammers, acids, vinegar) without a trusted adult.</div></li>
+      <li><span>🧼</span><div><b>Wash your hands</b> after handling rocks, and keep them away from your mouth and eyes.</div></li>
     </ul>
-    <p>Stay away from cliffs, quarries, mines and railroad tracks, and only collect where it‚Äôs allowed.</p>
+    <p>Stay away from cliffs, quarries, mines and railroad tracks, and only collect where it’s allowed.</p>
   </section>
 
   <div class="layout">
@@ -277,21 +277,21 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;padding:8px 0 18px}
           <canvas id="photo" aria-label="Your rock photo"></canvas>
           <video id="live" playsinline muted autoplay aria-label="Live camera view"></video>
           <canvas id="draw" class="draw" aria-label="Draw a loop around the rock"></canvas>
-          <div class="ctip" id="ctip">‚úèÔ∏è Draw a loop around the rock</div>
+          <div class="ctip" id="ctip">✏️ Draw a loop around the rock</div>
           <span class="ptag" id="ptag">Your photo</span>
           <div class="livebar">
-            <button class="btn" id="snapBtn" type="button">üì∏ Snap</button>
+            <button class="btn" id="snapBtn" type="button">📸 Snap</button>
             <button class="btn ghost" id="cancelLive" type="button">Cancel</button>
           </div>
         </div>
-        <div class="circlebar"><span>‚úì Rock circled</span><button class="btn ghost small" id="redrawBtn" type="button">‚úèÔ∏è Redraw circle</button></div>
+        <div class="circlebar"><span>✓ Rock circled</span><button class="btn ghost small" id="redrawBtn" type="button">✏️ Redraw circle</button></div>
 
         <input class="vh" type="file" id="camInput" accept="image/*" capture="environment">
         <input class="vh" type="file" id="fileInput" accept="image/*">
         <div class="btnrow">
-          <label class="btn" for="camInput">üì∑ Take photo</label>
-          <label class="btn ghost" for="fileInput">üñºÔ∏è Upload</label>
-          <button class="btn ghost" id="liveBtn" type="button" hidden>üé• Live view</button>
+          <label class="btn" for="camInput">📷 Take photo</label>
+          <label class="btn ghost" for="fileInput">🖼️ Upload</label>
+          <button class="btn ghost" id="liveBtn" type="button" hidden>🎥 Live view</button>
         </div>
         <p class="status" id="status" aria-live="polite"></p>
         <div id="hint" hidden></div>
@@ -305,9 +305,9 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;padding:8px 0 18px}
       <!-- STEP 2: AI DETECTIVE -->
       <section class="panel" aria-labelledby="h2ai">
         <h2 id="h2ai"><span class="step">2</span> AI detective</h2>
-        <p class="sub">The AI looks at the rock you circled, works out what it could be using the built-in rock guide, then double-checks with a second look and your clues. Opened inside Claude, it also searches the web. A photo can‚Äôt prove everything (like diamond vs. cubic zirconia), and the AI will say so.</p>
+        <p class="sub">The AI looks at the rock you circled, works out what it could be using the built-in rock guide, then double-checks with a second look and your clues. Opened inside Claude, it also searches the web. A photo can’t prove everything (like diamond vs. cubic zirconia), and the AI will say so.</p>
         <div class="aibar">
-          <button class="btn" id="aiBtn" type="button" disabled>üî¨ Research &amp; identify</button>
+          <button class="btn" id="aiBtn" type="button" disabled>🔬 Research &amp; identify</button>
           <button class="btn ghost" id="aiStop" type="button" hidden>Stop</button>
         </div>
         <p class="status" id="aiNote" aria-live="polite"></p>
@@ -321,10 +321,10 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;padding:8px 0 18px}
       <!-- STEP 3: CLUES -->
       <section class="panel" aria-labelledby="h2clues">
         <h2 id="h2clues"><span class="step">3</span> Clues you can see <span class="count" id="clueCount">0 picked</span></h2>
-        <p class="sub">Tap one choice per row. Tap again to un-pick it. Skip any row you‚Äôre not sure about; fewer honest clues beat lots of guesses.</p>
+        <p class="sub">Tap one choice per row. Tap again to un-pick it. Skip any row you’re not sure about; fewer honest clues beat lots of guesses.</p>
         <div id="clues"></div>
         <div class="cluefoot">
-          <button class="btn ghost small" id="clearBtn" type="button">‚Ü∫ Clear all clues</button>
+          <button class="btn ghost small" id="clearBtn" type="button">↺ Clear all clues</button>
         </div>
       </section>
 
@@ -338,17 +338,17 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;padding:8px 0 18px}
         <div id="alert" hidden></div>
         <div id="filters" class="filters" hidden></div>
         <ol class="results" id="results"></ol>
-        <p class="note">Matches are best guesses, not a final answer. A photo can‚Äôt always tell look-alikes apart, so read the look-alike tips on each card.</p>
+        <p class="note">Matches are best guesses, not a final answer. A photo can’t always tell look-alikes apart, so read the look-alike tips on each card.</p>
       </section>
 
       <!-- LEARN -->
       <section class="panel" aria-labelledby="h4learn">
-        <h2 id="h4learn">üìö Rock know-how</h2>
+        <h2 id="h4learn">📚 Rock know-how</h2>
         <details>
-          <summary>Rocks vs. minerals: what‚Äôs the difference?</summary>
+          <summary>Rocks vs. minerals: what’s the difference?</summary>
           <p>A <b>mineral</b> is a natural, solid substance with a set chemical recipe and atoms stacked in a repeating crystal pattern. Quartz, calcite, mica and pyrite are minerals.</p>
           <p>A <b>rock</b> is a natural mix of one or more minerals (or natural glass, or plant material). Granite is a rock made of quartz, feldspar and mica. Some rocks are mostly one mineral: marble is mostly calcite and quartzite is mostly quartz.</p>
-          <p>Two tricky ones: <b>obsidian</b> is a rock but not a mineral, because it‚Äôs glass with no crystals. <b>Coal</b> is a rock made from ancient plants.</p>
+          <p>Two tricky ones: <b>obsidian</b> is a rock but not a mineral, because it’s glass with no crystals. <b>Coal</b> is a rock made from ancient plants.</p>
         </details>
         <details>
           <summary>The three rock groups</summary>
@@ -361,7 +361,7 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;padding:8px 0 18px}
         <details>
           <summary>How visual clues narrow it down</summary>
           <ul>
-            <li><b>Grain size</b> tells the rock‚Äôs story: coarse crystals (granite), invisible grains (basalt), sand you can feel (sandstone), pebbles (conglomerate).</li>
+            <li><b>Grain size</b> tells the rock’s story: coarse crystals (granite), invisible grains (basalt), sand you can feel (sandstone), pebbles (conglomerate).</li>
             <li><b>Layers</b> point to sedimentary rocks (shale) or squeezed metamorphic rocks (slate, schist, gneiss).</li>
             <li><b>Holes</b> come from gas bubbles in lava (pumice, scoria), but concrete and slag can have holes too.</li>
             <li><b>Shine</b> separates glass (obsidian), sparkly crystals (marble, schist), metal-like minerals (pyrite) and dull rocks (shale).</li>
@@ -378,20 +378,20 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;padding:8px 0 18px}
             <li>Drop it in a cup of water to see if it floats (pumice can!).</li>
             <li>Compare its weight to a similar-sized ordinary stone.</li>
           </ul>
-          <p><b>Only with a trusted adult</b> (and safety glasses): streak test on unglazed tile, scratch/hardness tests, vinegar or acid ‚Äúfizz‚Äù tests, and breaking rocks open.</p>
+          <p><b>Only with a trusted adult</b> (and safety glasses): streak test on unglazed tile, scratch/hardness tests, vinegar or acid “fizz” tests, and breaking rocks open.</p>
         </details>
         <details>
-          <summary>‚úÖ Field-test checklist: real rocks, good light</summary>
+          <summary>✅ Field-test checklist: real rocks, good light</summary>
           <ul class="tick">
             <li>Test outside in daylight or by a bright window, not under yellow lamps.</li>
             <li>Clean off dirt; look at a fresh, dry surface, then a wet one.</li>
             <li>Fill most of the photo with the rock; hold steady and tap to focus.</li>
             <li>Circle just the rock, leaving out the table, your hand and the background.</li>
-            <li>Load a new photo for each rock: old clues are cleared so they can‚Äôt mix in.</li>
+            <li>Load a new photo for each rock: old clues are cleared so they can’t mix in.</li>
             <li>Avoid strong shadows and your own reflection on shiny rocks.</li>
             <li>Check the photo hint against your own eyes: does the color match?</li>
-            <li>Tap ‚ÄúResearch &amp; identify‚Äù and compare the AI‚Äôs answer with the clue matches.</li>
-            <li>Pick only the clues you‚Äôre sure about, then read the top 3 cards.</li>
+            <li>Tap “Research &amp; identify” and compare the AI’s answer with the clue matches.</li>
+            <li>Pick only the clues you’re sure about, then read the top 3 cards.</li>
             <li>Read the look-alike tips: could it be concrete, slag, glass or brick?</li>
             <li>Try a rock you already know (a granite curb, a garden pebble) to test the app.</li>
             <li>Try the same rock on the phone and the computer to compare layouts.</li>
@@ -405,7 +405,7 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;padding:8px 0 18px}
     <aside class="card" id="card" aria-label="Rock info card" tabindex="-1"></aside>
   </div>
 
-  <footer>Rock Detective ¬∑ works offline ¬∑ a learning tool, not a lab test.</footer>
+  <footer>Rock Detective · works offline · a learning tool, not a lab test.</footer>
 </div>
 
 <div class="scrim" id="scrim"></div>
@@ -415,7 +415,7 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;padding:8px 0 18px}
 "use strict";
 /* =====================================================================
    DATA: clue rows
-   Each option: [id, chip label, short label for ‚Äúwhy‚Äù lines, swatch]
+   Each option: [id, chip label, short label for “why” lines, swatch]
    ===================================================================== */
 const CLUES = [
   {id:"color", title:"Color", w:1, tip:"Look at a clean spot in daylight. Wetting it with plain water shows the true color.", opts:[
@@ -476,7 +476,7 @@ const GROUPS = {
   metamorphic:{label:"Metamorphic rock", c:"#7e22ce", bg:"#f5eefd", blurb:"Metamorphic rocks are older rocks changed by heat and pressure deep underground, without melting."},
   mineral:{label:"Mineral (not a rock)", c:"#0f766e", bg:"#e8f6f3", blurb:"A mineral is a single natural substance with its own chemical recipe and crystal pattern. Rocks are made of minerals."},
   formation:{label:"Rock formation (special shape)", c:"#0369a1", bg:"#e7f3fb", blurb:"Not a rock type but a special structure that forms inside other rocks, such as old lava (basalt) or limestone."},
-  human:{label:"Human-made look-alike", c:"#475569", bg:"#eef1f5", blurb:"Made by people, so it isn‚Äôt a natural rock at all. These fool lots of rock hunters!"}
+  human:{label:"Human-made look-alike", c:"#475569", bg:"#eef1f5", blurb:"Made by people, so it isn’t a natural rock at all. These fool lots of rock hunters!"}
 };
 
 /* =====================================================================
@@ -491,9 +491,9 @@ const ROCKS = [
  forms:"Magma that cooled slowly deep underground, which gave its crystals time to grow big.",
  keys:["Coarse, interlocking crystals you can see with your eyes","Usually 3 colors: glassy gray quartz, white or pink feldspar, black mica or hornblende","No layers or stripes; the speckles point every which way","Hard and fairly heavy"],
  look:[["gneiss","Gneiss","Same minerals, but lined up in stripes or bands."],
-       ["concrete","Concrete","Concrete has sand and pebbles stuck in gray cement paste. Granite‚Äôs crystals fit together like a puzzle with no ‚Äúglue‚Äù."],
-       ["","Diorite & gabbro","Diorite is black-and-white ‚Äúsalt and pepper‚Äù with little quartz; gabbro is mostly dark."]],
- fact:"Mount Rushmore is carved into granite. And many kitchen countertops sold as ‚Äúgranite‚Äù are really other stones, like gneiss or gabbro!"},
+       ["concrete","Concrete","Concrete has sand and pebbles stuck in gray cement paste. Granite’s crystals fit together like a puzzle with no “glue”."],
+       ["","Diorite & gabbro","Diorite is black-and-white “salt and pepper” with little quartz; gabbro is mostly dark."]],
+ fact:"Mount Rushmore is carved into granite. And many kitchen countertops sold as “granite” are really other stones, like gneiss or gabbro!"},
 
 {id:"basalt", name:"Basalt", g:"igneous", sub:"Extrusive: cooled quickly from lava",
  c:{color:"dark|gray", texture:"fine|holes", shine:"dull|glassy", layers:"none|", weight:"heavy|normal", place:"nature|garden built"},
@@ -508,12 +508,12 @@ const ROCKS = [
 {id:"obsidian", name:"Obsidian", g:"igneous", sub:"Extrusive: natural volcanic glass",
  c:{color:"dark|warm clear", texture:"glassy|", shine:"glassy|", layers:"none|veins bands", weight:"normal|", place:"nature|garden"},
  forms:"Thick, silica-rich lava that cooled so fast that no crystals could form, so it froze as natural glass.",
- keys:["Very glassy shine, like black glass","Breaks with smooth, curved, shell-like surfaces (conchoidal fracture)","Usually black; may have red-brown streaks or white ‚Äúsnowflakes‚Äù","Thin edges can look see-through dark gray or brown","No grains or crystals at all"],
+ keys:["Very glassy shine, like black glass","Breaks with smooth, curved, shell-like surfaces (conchoidal fracture)","Usually black; may have red-brown streaks or white “snowflakes”","Thin edges can look see-through dark gray or brown","No grains or crystals at all"],
  look:[["glass","Man-made glass","Bottle and slag glass is often green, brown, blue or bright colors, may have perfectly round bubbles, molded curves or lettering, and turns up near towns, dumps and beaches."],
        ["slag","Slag","Slag can be glassy but is usually bubbly, rusty or metallic-looking, and heavier."],
-       ["chert","Chert / flint","Chert has a waxier, less glassy shine and thin edges aren‚Äôt see-through."],
+       ["chert","Chert / flint","Chert has a waxier, less glassy shine and thin edges aren’t see-through."],
        ["coal","Coal","Coal is much lighter and leaves black dust on your fingers."]],
- fact:"Obsidian edges can be sharper than a steel scalpel; some surgeons have even used obsidian blades. Because it‚Äôs glass with no crystals, it‚Äôs a rock but not a mineral (scientists call it a ‚Äúmineraloid‚Äù).",
+ fact:"Obsidian edges can be sharper than a steel scalpel; some surgeons have even used obsidian blades. Because it’s glass with no crystals, it’s a rock but not a mineral (scientists call it a “mineraloid”).",
  safe:"Edges can be razor-sharp. Hold it by smooth sides, and never try to break or chip it."},
 
 {id:"pumice", name:"Pumice", g:"igneous", sub:"Extrusive: frothy volcanic glass",
@@ -524,7 +524,7 @@ const ROCKS = [
        ["concrete","Lightweight concrete","Aerated concrete blocks are also light and holey, but have very even, round bubbles and sharp, flat sides."],
        ["","Dead coral","Coral shows a pattern of little star-shaped or branching cups instead of random bubbles."],
        ["slag","Foamy slag","Usually dark, glassy and heavier."]],
- fact:"Pumice is one of the few rocks that can float. After some undersea eruptions, huge ‚Äúpumice rafts‚Äù drift across the ocean for months."},
+ fact:"Pumice is one of the few rocks that can float. After some undersea eruptions, huge “pumice rafts” drift across the ocean for months."},
 
 {id:"scoria", name:"Scoria (lava rock)", g:"igneous", sub:"Extrusive: bubbly lava",
  c:{color:"dark warm|gray", texture:"holes|", shine:"dull|glassy", layers:"none|", weight:"normal|light", place:"nature garden|built"},
@@ -533,14 +533,14 @@ const ROCKS = [
  look:[["pumice","Pumice","Light-colored, very light, and often floats."],
        ["basalt","Basalt","Basalt has only a few holes, or none."],
        ["slag","Slag","Slag can look like scoria but is often glassy, rusty or rainbow-shiny, and found near industry or railroads."]],
- fact:"The ‚Äúlava rock‚Äù sold for gardens and gas grills is usually scoria. Its red color comes from iron that rusted (oxidized) while the lava was still hot."},
+ fact:"The “lava rock” sold for gardens and gas grills is usually scoria. Its red color comes from iron that rusted (oxidized) while the lava was still hot."},
 
 /* ---------- SEDIMENTARY ---------- */
 {id:"sandstone", name:"Sandstone", g:"sedimentary", sub:"Clastic: cemented sand grains",
  c:{color:"warm light|gray", texture:"sandy|fine", shine:"dull|sparkly", layers:"none bands|sheets fossils", weight:"normal|light", place:"nature garden|built"},
  forms:"Sand piled up by rivers, beaches or desert winds, then pressed and glued (cemented) together over a long time.",
  keys:["Feels gritty, like sandpaper","Sand-sized grains you can just see (1/16 to 2 mm)","Tan, cream, red, brown or white","May show layers or slanted stripes (cross-bedding)","Grains may rub off on your fingers"],
- look:[["quartzite","Quartzite","Much harder and smoother; its grains are fused, so it doesn‚Äôt feel gritty."],
+ look:[["quartzite","Quartzite","Much harder and smoother; its grains are fused, so it doesn’t feel gritty."],
        ["concrete","Concrete","Usually gray, with pebbles mixed into the sand and cement."],
        ["brick","Brick","Very even color all the way through, with flat molded sides, sometimes holes or bits of mortar."],
        ["limestone","Limestone","Usually smoother, not gritty, and may hold shell fossils."]],
@@ -553,12 +553,12 @@ const ROCKS = [
  look:[["slate","Slate","Harder, splits into smoother, stiffer sheets, and often has a slight sheen."],
        ["","Mudstone","The same material, but breaks into blocky chunks instead of thin layers."],
        ["coal","Coal","Much lighter and blacker, and leaves black dust on your hands."]],
- fact:"Shale and other mudrocks are the most common sedimentary rocks on Earth. Canada‚Äôs famous Burgess Shale preserves soft-bodied sea creatures more than 500 million years old."},
+ fact:"Shale and other mudrocks are the most common sedimentary rocks on Earth. Canada’s famous Burgess Shale preserves soft-bodied sea creatures more than 500 million years old."},
 
 {id:"limestone", name:"Limestone", g:"sedimentary", sub:"Chemical / biological: mostly calcite",
  c:{color:"light gray|warm", texture:"fine|sandy coarse", shine:"dull|sparkly", layers:"none fossils|bands sheets", weight:"normal|", place:"nature garden built|"},
  forms:"Built mostly from the shells and skeletons of sea creatures, or from calcite that settled out of warm, shallow seawater.",
- keys:["Usually white, cream, light gray or tan","Often smooth and fine-grained; some kinds are packed with shells","Made of the mineral calcite, which is softer than steel","Fizzes with dilute acid (adult-only test)","Can show fossils like shells, corals or crinoid ‚Äúdiscs‚Äù"],
+ keys:["Usually white, cream, light gray or tan","Often smooth and fine-grained; some kinds are packed with shells","Made of the mineral calcite, which is softer than steel","Fizzes with dilute acid (adult-only test)","Can show fossils like shells, corals or crinoid “discs”"],
  look:[["marble","Marble","Recrystallized limestone: sugary, sparkly crystals instead of a smooth or shelly look."],
        ["","Dolostone","Looks almost the same; it only fizzes weakly, and only when scraped into powder (adult test)."],
        ["concrete","Concrete","Concrete can fizz too! Look for gray cement paste with mixed pebbles, flat molded sides or rusty rebar."],
@@ -568,20 +568,20 @@ const ROCKS = [
 {id:"conglomerate", name:"Conglomerate", g:"sedimentary", sub:"Clastic: cemented rounded pebbles",
  c:{color:"speckled|warm gray light", texture:"pebbly|sandy", shine:"dull|", layers:"none|bands", weight:"normal heavy|", place:"nature|garden"},
  forms:"Rounded gravel and pebbles, tumbled smooth by rivers or waves, then cemented together with sand and mud.",
- keys:["Rounded pebbles (bigger than 2 mm) stuck in a finer, sandy ‚Äúglue‚Äù","Pebbles can be all different colors and rock types","Looks a bit like natural concrete","Pebbles often stick out of the surface"],
- look:[["concrete","Concrete: the big one!","Concrete has gray cement paste (not natural sand) between stones, often flat formed sides, air bubbles, and maybe rusty rebar. It‚Äôs found near roads, buildings and old foundations."],
+ keys:["Rounded pebbles (bigger than 2 mm) stuck in a finer, sandy “glue”","Pebbles can be all different colors and rock types","Looks a bit like natural concrete","Pebbles often stick out of the surface"],
+ look:[["concrete","Concrete: the big one!","Concrete has gray cement paste (not natural sand) between stones, often flat formed sides, air bubbles, and maybe rusty rebar. It’s found near roads, buildings and old foundations."],
        ["","Breccia","Looks similar, but its chunks are sharp and angular, not rounded."],
        ["sandstone","Sandstone","Only sand-sized grains, no pebbles."]],
- fact:"Conglomerate is nicknamed ‚Äúpuddingstone‚Äù because its pebbles look like the fruit in an old-fashioned plum pudding."},
+ fact:"Conglomerate is nicknamed “puddingstone” because its pebbles look like the fruit in an old-fashioned plum pudding."},
 
 {id:"coal", name:"Coal", g:"sedimentary", sub:"Organic: made from ancient plants",
  c:{color:"dark|", texture:"fine|flaky glassy", shine:"dull glassy|metallic", layers:"bands|sheets none", weight:"light|normal", place:"nature|built"},
- forms:"Ancient swamp plants buried, squeezed and heated over millions of years: peat ‚Üí lignite ‚Üí bituminous coal ‚Üí anthracite.",
+ forms:"Ancient swamp plants buried, squeezed and heated over millions of years: peat → lignite → bituminous coal → anthracite.",
  keys:["Black to brownish-black","Surprisingly light for its size","Dull and shiny bands, often in layers","Leaves black smudges on fingers and paper","Breaks into blocky chunks"],
- look:[["obsidian","Obsidian","Heavier and glassier, and doesn‚Äôt leave black dust."],
+ look:[["obsidian","Obsidian","Heavier and glassier, and doesn’t leave black dust."],
        ["slag","Slag & clinker","Burnt-coal leftovers and smelting waste are bubbly, gritty and heavier; common along old railroads."],
        ["shale","Black shale","Heavier, more gray, and splits into flat sheets."]],
- fact:"Much of the world‚Äôs coal formed about 300 million years ago in giant swamp forests. That time is even called the Carboniferous (‚Äúcoal-bearing‚Äù) Period.",
+ fact:"Much of the world’s coal formed about 300 million years ago in giant swamp forests. That time is even called the Carboniferous (“coal-bearing”) Period.",
  safe:"Coal dust is messy and not good to breathe. Wash your hands after handling it."},
 
 {id:"chert", name:"Chert & flint", g:"sedimentary", sub:"Chemical / biological: microscopic quartz",
@@ -593,15 +593,15 @@ const ROCKS = [
        ["glass","Glass","Shinier, often see-through, may have round bubbles."],
        ["limestone","Limestone","Much softer. Chert lumps (nodules) are often found inside limestone."]],
  fact:"Early humans shaped flint and chert into arrowheads and knives. For centuries, people struck flint against steel to make sparks for fire.",
- safe:"Broken chert and flint edges are sharp. Handle gently and don‚Äôt try to chip it."},
+ safe:"Broken chert and flint edges are sharp. Handle gently and don’t try to chip it."},
 
 /* ---------- METAMORPHIC ---------- */
 {id:"marble", name:"Marble", g:"metamorphic", sub:"Non-foliated: changed from limestone",
  c:{color:"light|gray warm green", texture:"coarse|fine", shine:"sparkly|glassy waxy", layers:"veins none|bands", weight:"normal|heavy", place:"nature garden built|"},
  forms:"Limestone heated and squeezed deep underground until its calcite recrystallized into interlocking crystals.",
  keys:["Sugary, sparkly crystals that catch the light","White, gray, pink or green, often with swirls or veins","Fairly soft for a stone (calcite); smooth and cool to the touch","Fizzes with dilute acid (adult-only test)","No layers you can split apart"],
- look:[["quartzite","Quartzite","Looks similar but is much harder (scratches glass) and won‚Äôt fizz in acid."],
-       ["limestone","Limestone","Usually dull and may have fossils; marble‚Äôs crystals sparkle."],
+ look:[["quartzite","Quartzite","Looks similar but is much harder (scratches glass) and won’t fizz in acid."],
+       ["limestone","Limestone","Usually dull and may have fossils; marble’s crystals sparkle."],
        ["","Cultured marble / plastic","Countertop look-alikes seem too perfect, feel warmer and lighter, and may show a plastic back."],
        ["","Alabaster (gypsum)","So soft that a fingernail can scratch it."]],
  fact:"Michelangelo carved his famous statue David from a single block of Carrara marble from Italy. The Taj Mahal is covered in white Makrana marble from India."},
@@ -609,16 +609,16 @@ const ROCKS = [
 {id:"quartzite", name:"Quartzite", g:"metamorphic", sub:"Non-foliated: changed from sandstone",
  c:{color:"light warm|gray", texture:"coarse|sandy fine", shine:"glassy sparkly|", layers:"none|bands", weight:"normal|heavy", place:"nature|garden built"},
  forms:"Quartz sandstone heated and squeezed until its grains fused together into one tough rock.",
- keys:["Very hard: can scratch glass (adult-only test)","Sugary or glassy look; grains fused together","Breaks through the grains, so broken faces feel smooth-ish, not gritty","White, pink, tan, gray or reddish","Doesn‚Äôt fizz in acid"],
+ keys:["Very hard: can scratch glass (adult-only test)","Sugary or glassy look; grains fused together","Breaks through the grains, so broken faces feel smooth-ish, not gritty","White, pink, tan, gray or reddish","Doesn’t fizz in acid"],
  look:[["marble","Marble","Softer and fizzes in acid; its crystals are calcite, not quartz."],
        ["sandstone","Sandstone","Feels gritty, and grains can rub off."],
        ["quartz","Vein quartz","One milky mass of quartz, without a grainy texture."]],
- fact:"Quartzite is so tough that it often forms ridges left standing after softer rocks wear away. Shopper tip: some ‚Äúquartzite‚Äù countertops are really marble, and ‚Äúquartz‚Äù countertops are man-made from crushed quartz and resin!"},
+ fact:"Quartzite is so tough that it often forms ridges left standing after softer rocks wear away. Shopper tip: some “quartzite” countertops are really marble, and “quartz” countertops are man-made from crushed quartz and resin!"},
 
 {id:"slate", name:"Slate", g:"metamorphic", sub:"Foliated: changed from shale",
  c:{color:"dark gray|green warm", texture:"fine|flaky", shine:"dull waxy|", layers:"sheets|", weight:"normal|", place:"nature built|garden"},
  forms:"Shale squeezed and gently heated, which lined up its tiny minerals so the rock splits into smooth sheets.",
- keys:["Splits into thin, smooth, stiff sheets","Very fine-grained: no visible grains","Dark gray, black, green, purple or red","Dull or slightly satiny sheen on flat faces","Harder than shale; doesn‚Äôt crumble easily"],
+ keys:["Splits into thin, smooth, stiff sheets","Very fine-grained: no visible grains","Dark gray, black, green, purple or red","Dull or slightly satiny sheen on flat faces","Harder than shale; doesn’t crumble easily"],
  look:[["shale","Shale","Softer, crumbles at the edges, with a dull, earthy look. Shale and slate are hard to tell apart in a photo."],
        ["schist","Schist","Sparkles with visible mica flakes and has wavy layers."],
        ["","Phyllite","One step past slate, with a shimmery, silvery sheen."]],
@@ -630,17 +630,17 @@ const ROCKS = [
  keys:["Glittery: full of shiny mica flakes","Wavy or crinkled layers","Flakes may peel or rub off","Silver, gray, greenish or dark; may hold red garnet crystals","Medium to coarse grains"],
  look:[["gneiss","Gneiss","Bold light-and-dark bands, and fewer flakes."],
        ["slate","Slate","Fine-grained and dull, with no glitter."],
-       ["mica","Loose mica","Just the flakes on their own; schist is a whole rock full of them. Gold-colored mica often fools people into thinking it‚Äôs gold."]],
- fact:"Much of Manhattan sits on Manhattan Schist, a strong rock that helps hold up New York City‚Äôs skyscrapers."},
+       ["mica","Loose mica","Just the flakes on their own; schist is a whole rock full of them. Gold-colored mica often fools people into thinking it’s gold."]],
+ fact:"Much of Manhattan sits on Manhattan Schist, a strong rock that helps hold up New York City’s skyscrapers."},
 
 {id:"gneiss", name:"Gneiss", g:"metamorphic", sub:"Foliated: banded, high-grade",
  c:{color:"speckled|gray warm dark light", texture:"coarse|", shine:"sparkly|dull glassy", layers:"bands|wavy", weight:"normal|heavy", place:"nature|garden built"},
  forms:"Rocks like granite or shale cooked and squeezed so hard, deep underground, that their minerals separated into bands.",
- keys:["Bold light and dark bands or stripes, often wavy","Coarse grains you can see","Hard and tough; doesn‚Äôt split into sheets","Light bands: quartz and feldspar. Dark bands: mica or hornblende"],
+ keys:["Bold light and dark bands or stripes, often wavy","Coarse grains you can see","Hard and tough; doesn’t split into sheets","Light bands: quartz and feldspar. Dark bands: mica or hornblende"],
  look:[["granite","Granite","The same speckled minerals, but with no stripes."],
        ["schist","Schist","Flakier and more glittery."],
        ["sandstone","Striped sandstone","Feels gritty, and its grains are rounded sand."]],
- fact:"Gneiss is pronounced ‚Äúnice‚Äù. The Acasta Gneiss in northern Canada is about 4 billion years old, among the oldest rocks known on Earth."},
+ fact:"Gneiss is pronounced “nice”. The Acasta Gneiss in northern Canada is about 4 billion years old, among the oldest rocks known on Earth."},
 
 /* ---------- MINERALS ---------- */
 {id:"quartz", name:"Quartz", g:"mineral", sub:"Silicate mineral (silicon dioxide)", foundIn:"granite, sandstone, quartzite, chert and veins in many rocks",
@@ -649,12 +649,12 @@ const ROCKS = [
  keys:["Glassy shine","Clear, milky white, pink (rose), purple (amethyst) or smoky gray","Crystals are six-sided columns that end in a point","Very hard (7): scratches glass (adult-only test)","No flat cleavage; breaks with curved surfaces"],
  look:[["glass","Glass","Softer, may have round bubbles or mold lines, and never grows six-sided points."],
        ["calcite","Calcite","Much softer, breaks into slanted box shapes, and fizzes in acid."],
-       ["","Plastic or resin ‚Äúcrystals‚Äù","Light, feel warm, and scratch easily."]],
- fact:"Quartz is the second most common mineral in Earth‚Äôs continental crust, after feldspar. Tiny quartz crystals vibrate at a steady rate when electricity passes through them, which is why many watches say ‚ÄúQUARTZ‚Äù."},
+       ["","Plastic or resin “crystals”","Light, feel warm, and scratch easily."]],
+ fact:"Quartz is the second most common mineral in Earth’s continental crust, after feldspar. Tiny quartz crystals vibrate at a steady rate when electricity passes through them, which is why many watches say “QUARTZ”."},
 
 {id:"calcite", name:"Calcite", g:"mineral", sub:"Carbonate mineral (calcium carbonate)", foundIn:"limestone, marble, cave formations and veins",
  c:{color:"clear light|warm green", texture:"crystal|coarse glassy", shine:"glassy|waxy", layers:"none|bands", weight:"normal|", place:"nature|garden"},
- forms:"Grows in caves, veins and seabeds from water carrying dissolved calcium carbonate. It‚Äôs the main mineral in limestone and marble.",
+ forms:"Grows in caves, veins and seabeds from water carrying dissolved calcium carbonate. It’s the main mineral in limestone and marble.",
  keys:["Breaks into slanted box shapes (rhombs) with flat, shiny faces","Clear, white, honey-yellow, orange or green","Glassy to pearly shine","Soft (3): a steel nail scratches it (adult test)","Fizzes in dilute acid (adult-only test)"],
  look:[["quartz","Quartz","Much harder, no flat breaking faces, and no fizz."],
        ["","Gypsum","Even softer: your fingernail can scratch it."],
@@ -669,16 +669,16 @@ const ROCKS = [
  look:[["pyrite","Pyrite","Gold-colored mica can be mistaken for pyrite or gold, but mica flakes apart instead of forming solid cubes or nuggets."],
        ["","Real gold","Very heavy, soft, bends instead of flaking, and stays golden even in shade."],
        ["schist","Schist","A whole rock packed with mica flakes."]],
- fact:"Clear muscovite mica was once used for window panes and called ‚ÄúMuscovy glass‚Äù. That‚Äôs where the name muscovite comes from."},
+ fact:"Clear muscovite mica was once used for window panes and called “Muscovy glass”. That’s where the name muscovite comes from."},
 
-{id:"pyrite", name:"Pyrite (fool‚Äôs gold)", g:"mineral", sub:"Sulfide mineral (iron sulfide)", foundIn:"shale, coal, slate and quartz veins",
+{id:"pyrite", name:"Pyrite (fool’s gold)", g:"mineral", sub:"Sulfide mineral (iron sulfide)", foundIn:"shale, coal, slate and quartz veins",
  c:{color:"gold|", texture:"crystal|coarse fine", shine:"metallic|", layers:"none|", weight:"heavy|", place:"nature|garden jewelry"},
  forms:"Grows from hot, sulfur-rich fluids, and in muddy, low-oxygen sediments.",
  keys:["Brassy, pale-gold metallic shine","Often forms cubes or clusters of cubes","Heavy for its size","Hard and brittle (gold is soft and bendy)","Greenish-black streak (adult-supervised streak test)"],
  look:[["","Real gold","Deeper yellow, very soft, bends rather than breaks, leaves a gold streak, and rarely forms cubes."],
        ["","Chalcopyrite","A deeper brassy yellow that often tarnishes to rainbow colors."],
        ["mica","Gold-colored mica","Flaky and very light."]],
- fact:"Pyrite‚Äôs name comes from ‚Äúpyr‚Äù, the Greek word for fire, because it throws sparks when struck against steel.",
+ fact:"Pyrite’s name comes from “pyr”, the Greek word for fire, because it throws sparks when struck against steel.",
  safe:"Wash your hands after handling. Store it dry: some pyrite slowly crumbles and makes acid in damp air."},
 
 {id:"hematite", name:"Hematite", g:"mineral", sub:"Oxide mineral (iron oxide)", foundIn:"red sandstone, banded iron formations and red soils",
@@ -687,8 +687,8 @@ const ROCKS = [
  keys:["Metallic silver-gray to black, or dull rusty red-brown","Always leaves a reddish-brown streak (adult-supervised streak test)","Heavy for its size","Usually not attracted to a magnet"],
  look:[["","Magnetite","Looks similar, but leaves a black streak and sticks to a magnet."],
        ["slag","Iron slag & scrap metal","Often rusty, bubbly and strongly magnetic."],
-       ["","Shiny ‚Äúmagnetic hematite‚Äù jewelry","Usually man-made. Real hematite is barely magnetic, if at all."]],
- fact:"Iron oxides like hematite help make Mars red, and NASA‚Äôs Opportunity rover found tiny hematite balls there nicknamed ‚Äúblueberries‚Äù."},
+       ["","Shiny “magnetic hematite” jewelry","Usually man-made. Real hematite is barely magnetic, if at all."]],
+ fact:"Iron oxides like hematite help make Mars red, and NASA’s Opportunity rover found tiny hematite balls there nicknamed “blueberries”."},
 
 {id:"amethyst", name:"Amethyst", g:"mineral", sub:"Purple variety of quartz", foundIn:"geodes and gas pockets in old lava (basalt), and quartz veins",
  c:{color:"purple|clear light", texture:"crystal hollow|glassy coarse faceted", shine:"glassy|sparkly", layers:"none|bands", weight:"normal|", place:"nature garden|jewelry"},
@@ -697,8 +697,8 @@ const ROCKS = [
  look:[["fluorite","Fluorite","Softer, grows as cubes instead of pointed six-sided crystals, and often has purple and green bands."],
        ["glass","Purple glass","Color is too even, may have round bubbles, and has no six-sided points."],
        ["","Dyed agate or quartz","Very bright, unnatural pink or purple, with color pooled in cracks."]],
- fact:"Much of the yellow-orange ‚Äúcitrine‚Äù sold in shops is really amethyst that was heated until it changed color. Some amethyst geodes from Brazil and Uruguay are taller than an adult!",
- safe:"Crystal points can be sharp. Don‚Äôt crack open geodes without a trusted adult and safety glasses."},
+ fact:"Much of the yellow-orange “citrine” sold in shops is really amethyst that was heated until it changed color. Some amethyst geodes from Brazil and Uruguay are taller than an adult!",
+ safe:"Crystal points can be sharp. Don’t crack open geodes without a trusted adult and safety glasses."},
 
 {id:"fluorite", name:"Fluorite", g:"mineral", sub:"Halide mineral (calcium fluoride)", foundIn:"veins with quartz and calcite, often near lead and zinc ores",
  c:{color:"purple green|clear light warm", texture:"crystal|coarse glassy", shine:"glassy|", layers:"bands none|", weight:"normal|heavy", place:"nature|garden"},
@@ -716,19 +716,19 @@ const ROCKS = [
  look:[["amethyst","Amethyst","The purple crystals inside many geodes. A loose amethyst cluster is amethyst; a hollow rock lined with it is a geode."],
        ["","Thunderegg / agate nodule","A solid version, filled all the way with agate, with no hollow center."],
        ["","Dyed geodes","Bright blue, pink or green geodes are usually dyed."]],
- fact:"From the outside, most geodes look like plain, lumpy rocks. The word geode comes from a Greek word meaning ‚Äúearthlike,‚Äù because of their round shape.",
+ fact:"From the outside, most geodes look like plain, lumpy rocks. The word geode comes from a Greek word meaning “earthlike,” because of their round shape.",
  safe:"Cracking geodes needs safety glasses and a trusted adult. Many rock shops will crack one open for you."},
 
 {id:"diamond", name:"Diamond", g:"mineral", sub:"Native element mineral (pure carbon)", foundIn:"kimberlite pipes (old volcanic vents) and the river gravels washed out of them",
  c:{color:"clear light|warm gray dark", texture:"faceted crystal|glassy", shine:"sparkly glassy|waxy", layers:"none|", weight:"normal|", place:"jewelry|nature garden"},
- forms:"Carbon squeezed and heated about 150 km or more below the surface, in Earth‚Äôs mantle, then carried up fast by rare volcanic eruptions through pipes of a rock called kimberlite.",
- keys:["Hardest natural material (10)","Very bright ‚Äúadamantine‚Äù shine; cut stones flash white light and some rainbow ‚Äúfire‚Äù","Rough crystals are often 8-sided (octahedrons) with a frosted or greasy look","Usually colorless to yellow or brown; rarely pink, blue or green","Breath fog test: fog on a real diamond clears almost at once (but some look-alikes do this too)"],
- look:[["simulants","Cubic zirconia & moissanite","More rainbow fire; cubic zirconia is heavier and softer; moissanite shows doubled facet edges. Only a jeweler‚Äôs tester can be sure."],
+ forms:"Carbon squeezed and heated about 150 km or more below the surface, in Earth’s mantle, then carried up fast by rare volcanic eruptions through pipes of a rock called kimberlite.",
+ keys:["Hardest natural material (10)","Very bright “adamantine” shine; cut stones flash white light and some rainbow “fire”","Rough crystals are often 8-sided (octahedrons) with a frosted or greasy look","Usually colorless to yellow or brown; rarely pink, blue or green","Breath fog test: fog on a real diamond clears almost at once (but some look-alikes do this too)"],
+ look:[["simulants","Cubic zirconia & moissanite","More rainbow fire; cubic zirconia is heavier and softer; moissanite shows doubled facet edges. Only a jeweler’s tester can be sure."],
        ["","Lab-grown diamond","A real diamond made in a factory, with the same carbon and hardness. Only a gem lab can tell it from a mined one."],
        ["quartz","Clear quartz","Much less sparkle; natural crystals are six-sided columns, not 8-sided."],
        ["glass","Glass","Softer, often with tiny round bubbles and worn facet edges, and much less fire."]],
  fact:"Most natural diamonds are between 1 and 3.5 billion years old. At Crater of Diamonds State Park in Arkansas, visitors can search for real diamonds and keep what they find!",
- safe:"A photo can‚Äôt prove a diamond. Ask a jeweler or gem lab to test it, and never scratch or hit a stone to test it: you can damage it or other things."},
+ safe:"A photo can’t prove a diamond. Ask a jeweler or gem lab to test it, and never scratch or hit a stone to test it: you can damage it or other things."},
 
 {id:"corundum", name:"Ruby & sapphire (corundum)", g:"mineral", sub:"Oxide mineral (aluminum oxide)", foundIn:"marble, gneiss and some basalts, and in river gravels",
  c:{color:"warm purple|clear light gray dark green", texture:"crystal faceted|glassy", shine:"glassy sparkly|", layers:"none|bands", weight:"heavy|normal", place:"jewelry nature|garden"},
@@ -737,7 +737,7 @@ const ROCKS = [
  look:[["garnet","Garnet","Also red, but grows as round, many-sided balls, not six-sided barrels."],
        ["","Spinel","A real gem that can look just like ruby or sapphire; a gem lab tells them apart."],
        ["glass","Colored glass","Softer, and may have round bubbles and swirl marks."]],
- fact:"The famous ‚ÄúBlack Prince‚Äôs Ruby‚Äù in Britain‚Äôs Imperial State Crown isn‚Äôt a ruby at all: it‚Äôs a red spinel."},
+ fact:"The famous “Black Prince’s Ruby” in Britain’s Imperial State Crown isn’t a ruby at all: it’s a red spinel."},
 
 {id:"garnet", name:"Garnet", g:"mineral", sub:"Silicate mineral group", foundIn:"schist, gneiss and some granites, and in beach and river sands",
  c:{color:"warm dark|green purple", texture:"crystal faceted|coarse", shine:"glassy|sparkly", layers:"none|", weight:"heavy|normal", place:"nature jewelry|garden"},
@@ -746,18 +746,18 @@ const ROCKS = [
  look:[["corundum","Ruby","Harder, with six-sided crystals instead of round ones."],
        ["glass","Red glass","Softer, too even in color, and may have bubbles."],
        ["schist","Schist","Garnets often grow inside schist: the rock is schist, the red balls are garnet."]],
- fact:"Garnet is January‚Äôs birthstone. Crushed garnet is so hard and sharp that it‚Äôs used for sandpaper and for water jets that cut through steel!"},
+ fact:"Garnet is January’s birthstone. Crushed garnet is so hard and sharp that it’s used for sandpaper and for water jets that cut through steel!"},
 
 /* ---------- HUMAN-MADE LOOK-ALIKES ---------- */
 {id:"concrete", name:"Concrete", g:"human", sub:"Cement + sand + gravel",
  c:{color:"gray|light speckled", texture:"pebbly sandy|holes", shine:"dull|", layers:"none|", weight:"normal|heavy", place:"built|nature garden"},
  forms:"Made by people: cement powder, sand, gravel and water mixed together and poured into molds.",
- keys:["Gray cement ‚Äúpaste‚Äù with sand and pebbles stuck in it","Flat, straight or perfectly curved sides from a mold","Small round air bubbles","Maybe rusty metal rebar or wire","Found near roads, buildings, old foundations or riverbanks"],
+ keys:["Gray cement “paste” with sand and pebbles stuck in it","Flat, straight or perfectly curved sides from a mold","Small round air bubbles","Maybe rusty metal rebar or wire","Found near roads, buildings, old foundations or riverbanks"],
  look:[["conglomerate","Conglomerate","Natural sandy cement between its pebbles, and usually no flat molded sides."],
        ["granite","Granite","Interlocking crystals with no paste between them."],
-       ["limestone","Limestone","Both can fizz in acid, so the fizz test can‚Äôt tell them apart."]],
- fact:"The Romans built the dome of the Pantheon in Rome from concrete almost 1,900 years ago. It‚Äôs still the biggest unreinforced concrete dome in the world!",
- safe:"Broken concrete can hide sharp rebar and wire. Don‚Äôt dig around in rubble piles."},
+       ["limestone","Limestone","Both can fizz in acid, so the fizz test can’t tell them apart."]],
+ fact:"The Romans built the dome of the Pantheon in Rome from concrete almost 1,900 years ago. It’s still the biggest unreinforced concrete dome in the world!",
+ safe:"Broken concrete can hide sharp rebar and wire. Don’t dig around in rubble piles."},
 
 {id:"slag", name:"Slag", g:"human", sub:"Waste from melting metal ore",
  c:{color:"dark gray|green warm silver purple", texture:"holes glassy|", shine:"glassy metallic|dull", layers:"none|veins", weight:"heavy|light normal", place:"built|nature garden"},
@@ -766,7 +766,7 @@ const ROCKS = [
  look:[["basalt","Basalt","Even, fine-grained and stony, with few or no holes and no rainbow sheen."],
        ["obsidian","Obsidian","Smooth black glass without lots of bubbles or rust."],
        ["scoria","Scoria","Natural lava rock: crunchy, red-brown or black, and not glassy-swirly."]],
- fact:"Slag is one of the most common ‚Äúmeteor-wrongs‚Äù: rocks that people think are meteorites but aren‚Äôt. It‚Äôs also crushed for railroad beds and roads.",
+ fact:"Slag is one of the most common “meteor-wrongs”: rocks that people think are meteorites but aren’t. It’s also crushed for railroad beds and roads.",
  safe:"Some slag contains leftover metals. Wash your hands after touching it, and never collect near railroad tracks or active factories."},
 
 {id:"glass", name:"Glass (bottle, beach & slag glass)", g:"human", sub:"Melted sand, shaped by people",
@@ -790,8 +790,8 @@ const ROCKS = [
 {id:"simulants", name:"Cubic zirconia & moissanite", g:"human", sub:"Lab-made diamond look-alikes",
  c:{color:"clear|light warm green purple", texture:"faceted|crystal glassy", shine:"sparkly glassy|", layers:"none|", weight:"normal heavy|", place:"jewelry|built garden nature"},
  forms:"Made in factories: cubic zirconia (zirconium oxide) is grown from melted powder, and moissanite (silicon carbide) is grown from vapor. Natural moissanite exists but is extremely rare.",
- keys:["Lots of rainbow ‚Äúfire‚Äù flashes, often more than a diamond","Usually perfectly clean inside","Cubic zirconia feels heavier than a diamond of the same size","Moissanite shows doubled facet edges when you look through the top (double refraction)","Inexpensive jewelry stones"],
- look:[["diamond","Diamond","Less rainbow fire than moissanite, and often tiny natural specks inside. A jeweler‚Äôs diamond tester or gem lab can tell."],
+ keys:["Lots of rainbow “fire” flashes, often more than a diamond","Usually perfectly clean inside","Cubic zirconia feels heavier than a diamond of the same size","Moissanite shows doubled facet edges when you look through the top (double refraction)","Inexpensive jewelry stones"],
+ look:[["diamond","Diamond","Less rainbow fire than moissanite, and often tiny natural specks inside. A jeweler’s diamond tester or gem lab can tell."],
        ["glass","Glass","Softer, with rounded facet edges and sometimes bubbles."],
        ["quartz","Clear quartz","Natural, with much less sparkle."]],
  fact:"Henri Moissan found natural moissanite in 1893 in pieces of the meteorite that made Meteor Crater in Arizona. Nearly all moissanite in jewelry today is made in labs."}
@@ -843,7 +843,7 @@ const state = { sel:{}, tab:"match", filter:"all", current:null, pinned:false, h
 const gated = () => state.hasPhoto && !state.circle;
 
 /* =====================================================================
-   SCORING: strong clue = full points, ‚Äúmaybe‚Äù = half, mismatch = small penalty.
+   SCORING: strong clue = full points, “maybe” = half, mismatch = small penalty.
    Weight and place count a bit less than what you can see.
    ===================================================================== */
 function scoreRock(r){
@@ -890,7 +890,7 @@ function syncChips(){
    ===================================================================== */
 function resultItem(x, showScore){
   const g = GROUPS[x.r.g], pct = Math.round(x.p * 100), [lab, cls] = levelOf(x.p);
-  const why = showScore ? (x.fits.length ? "Fits: " + x.fits.join(", ") : "") + (x.misses.length ? (x.fits.length ? " ¬∑ " : "") + "Doesn‚Äôt fit: " + x.misses.join(", ") : "") : x.r.sub;
+  const why = showScore ? (x.fits.length ? "Fits: " + x.fits.join(", ") : "") + (x.misses.length ? (x.fits.length ? " · " : "") + "Doesn’t fit: " + x.misses.join(", ") : "") : x.r.sub;
   return `<li><button type="button" class="result${state.current === x.r.id ? " current" : ""}" data-open="${x.r.id}" style="--c:${g.c}">
       <span class="dot"></span>
       <span class="rname">${esc(x.r.name)}${x.r.g === "human" ? '<span class="tagh">not a rock</span>' : ""}</span>
@@ -918,7 +918,7 @@ function renderResults(){
 
   if (gated()){
     alertEl.hidden = true;
-    list.innerHTML = `<li class="empty">‚úèÔ∏è <b>Circle your rock first.</b><br>Draw a loop around the rock in the photo (step 1) so the app looks only at the rock. Then the matches appear here.</li>`;
+    list.innerHTML = `<li class="empty">✏️ <b>Circle your rock first.</b><br>Draw a loop around the rock in the photo (step 1) so the app looks only at the rock. Then the matches appear here.</li>`;
     return;
   }
 
@@ -930,13 +930,13 @@ function renderResults(){
 
   const r = ranked(), shown = r.filter(x => x.p >= 0.3).slice(0, 8);
   list.innerHTML = shown.length ? shown.map(x => resultItem(x, true)).join("")
-    : `<li class="empty">No good match with these clues. Try un-picking a clue you weren‚Äôt sure about.</li>`;
+    : `<li class="empty">No good match with these clues. Try un-picking a clue you weren’t sure about.</li>`;
 
   const humans = r.slice(0, 3).filter(x => x.r.g === "human" && x.p >= 0.5);
   if (humans.length || state.sel.place === "built"){
     const names = humans.length ? humans.map(x => x.r.name.split(" (")[0].toLowerCase()).join(" or ") : "concrete, slag, glass or brick";
     alertEl.hidden = false;
-    alertEl.innerHTML = `<div class="alert"><span aria-hidden="true">üöß</span><div><b>Look-alike alert:</b> this might be human-made (${esc(names)}). Check for flat molded sides, perfectly round bubbles, rusty metal or rainbow sheen, and think about where you found it.</div></div>`;
+    alertEl.innerHTML = `<div class="alert"><span aria-hidden="true">🚧</span><div><b>Look-alike alert:</b> this might be human-made (${esc(names)}). Check for flat molded sides, perfectly round bubbles, rusty metal or rainbow sheen, and think about where you found it.</div></div>`;
   } else alertEl.hidden = true;
 }
 
@@ -954,23 +954,23 @@ function renderCard(id){
   const r = byId[id]; if (!r) return;
   state.current = id;
   const g = GROUPS[r.g], sc = picked() ? scoreRock(r) : null;
-  const looks = r.look.map(([lid, name, tip]) => `<li>${lid && byId[lid] ? `<button type="button" class="linky" data-go="${lid}">${esc(name)} ‚Ä∫</button>` : `<b>${esc(name)}</b>`}<span>${esc(tip)}</span></li>`).join("");
+  const looks = r.look.map(([lid, name, tip]) => `<li>${lid && byId[lid] ? `<button type="button" class="linky" data-go="${lid}">${esc(name)} ›</button>` : `<b>${esc(name)}</b>`}<span>${esc(tip)}</span></li>`).join("");
   card.innerHTML = `
     <div class="grab" aria-hidden="true"></div>
     <div class="cband" style="--c:${g.c};--bg2:${g.bg}">
-      <button type="button" class="close" id="closeCard" aria-label="Close card">√ó</button>
+      <button type="button" class="close" id="closeCard" aria-label="Close card">×</button>
       <span class="badge">${esc(g.label)}</span>
       <h2>${esc(r.name)}</h2>
       <p class="csub">${esc(r.sub)}</p>
     </div>
     <div class="cbody">
       <p class="blurb">${esc(g.blurb)}${r.foundIn ? ` <b>Often found in:</b> ${esc(r.foundIn)}.` : ""}</p>
-      ${sc ? `<div class="fit" aria-label="How your clues compare">${sc.fits.map(f => `<span>‚úì ${esc(f)}</span>`).join("")}${sc.misses.map(f => `<span class="no">‚úó ${esc(f)}</span>`).join("")}</div>` : ""}
-      <h3>üåã How it forms</h3><p>${esc(r.forms)}</p>
-      <h3>üîç Key clues</h3><ul>${r.keys.map(k => `<li>${esc(k)}</li>`).join("")}</ul>
-      <h3>üëÄ Look-alikes to watch out for</h3><ul class="looks">${looks}</ul>
-      <div class="fact"><h3>‚ú® Fun fact</h3><p>${esc(r.fact)}</p></div>
-      <div class="safe-note">‚ö†Ô∏è ${esc(r.safe || "Look, photograph and compare. Don‚Äôt lick, hit or break it, and only do scratch, streak or acid tests with a trusted adult.")}</div>
+      ${sc ? `<div class="fit" aria-label="How your clues compare">${sc.fits.map(f => `<span>✓ ${esc(f)}</span>`).join("")}${sc.misses.map(f => `<span class="no">✗ ${esc(f)}</span>`).join("")}</div>` : ""}
+      <h3>🌋 How it forms</h3><p>${esc(r.forms)}</p>
+      <h3>🔍 Key clues</h3><ul>${r.keys.map(k => `<li>${esc(k)}</li>`).join("")}</ul>
+      <h3>👀 Look-alikes to watch out for</h3><ul class="looks">${looks}</ul>
+      <div class="fact"><h3>✨ Fun fact</h3><p>${esc(r.fact)}</p></div>
+      <div class="safe-note">⚠️ ${esc(r.safe || "Look, photograph and compare. Don’t lick, hit or break it, and only do scratch, streak or acid tests with a trusted adult.")}</div>
       <p class="disclaimer">Photo + clues = a best guess, not a sure answer. For a confident ID, show it to a rock club, museum or geologist.</p>
     </div>`;
   card.scrollTop = 0;
@@ -998,7 +998,7 @@ function renderPeek(){
   const [lab] = levelOf(top.p);
   peek.style.setProperty("--c", GROUPS[top.r.g].c);
   peek.dataset.open = top.r.id;
-  peek.innerHTML = `<span class="pdot"></span><span><small>Top match ¬∑ ${esc(lab)}</small><b>${esc(top.r.name)}</b></span><span class="go">View card ‚Ä∫</span>`;
+  peek.innerHTML = `<span class="pdot"></span><span><small>Top match · ${esc(lab)}</small><b>${esc(top.r.name)}</b></span><span class="go">View card ›</span>`;
   peek.hidden = false;
 }
 
@@ -1048,27 +1048,27 @@ function newPhoto(tag, isDemo){
 
 function handleFile(file){
   if (!file) return;
-  say("Loading photo‚Ä¶");
+  say("Loading photo…");
   const fr = new FileReader();
   fr.onload = () => {
     const img = new Image();
     img.onload = () => { showImage(img, "Your photo"); say("Photo loaded. Now draw a loop around the rock with your finger."); };
-    img.onerror = () => say("Couldn‚Äôt open that image. Try a JPG or PNG photo.");
+    img.onerror = () => say("Couldn’t open that image. Try a JPG or PNG photo.");
     img.src = fr.result;
   };
-  fr.onerror = () => say("Couldn‚Äôt read that file.");
+  fr.onerror = () => say("Couldn’t read that file.");
   fr.readAsDataURL(file);
 }
 $("#camInput").addEventListener("change", e => { handleFile(e.target.files[0]); e.target.value = ""; });
 $("#fileInput").addEventListener("change", e => { handleFile(e.target.files[0]); e.target.value = ""; });
 
-/* Live view needs a secure page (https or localhost). Otherwise ‚ÄúTake photo‚Äù still works. */
+/* Live view needs a secure page (https or localhost). Otherwise “Take photo” still works. */
 if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.isSecureContext) $("#liveBtn").hidden = false;
 $("#liveBtn").addEventListener("click", async () => {
   try{
     stream = await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:"environment"}}, audio:false});
     video.srcObject = stream; await video.play(); setPreview("live"); say("Point at the rock, then tap Snap.");
-  }catch(err){ say("Live camera isn‚Äôt available here. Use ‚ÄúTake photo‚Äù instead."); stopLive(); }
+  }catch(err){ say("Live camera isn’t available here. Use “Take photo” instead."); stopLive(); }
 });
 function stopLive(){ if (stream){ stream.getTracks().forEach(t => t.stop()); stream = null; } video.srcObject = null; }
 $("#snapBtn").addEventListener("click", () => {
@@ -1173,8 +1173,8 @@ function renderHint(){
   el.hidden = false;
   el.innerHTML = `<div class="hint"><span class="hsw" style="background:rgb(${h.rgb.join(",")})"></span><div>
     <b>Photo hint:</b> inside your circle, the rock ${esc(h.text)}${/[.?!]$/.test(h.text) ? "" : "."}
-    <div>${using ? `<span class="count">‚úì Using ‚Äú${esc(lab)}‚Äù</span>` : `<button type="button" class="btn small" id="useHint">Use ‚Äú${esc(lab)}‚Äù as the color clue</button>`}</div>
-    <small>A camera can‚Äôt feel grains, weight or hardness, and shadows, wet spots and indoor light change colors. Trust your eyes too.</small></div></div>`;
+    <div>${using ? `<span class="count">✓ Using “${esc(lab)}”</span>` : `<button type="button" class="btn small" id="useHint">Use “${esc(lab)}” as the color clue</button>`}</div>
+    <small>A camera can’t feel grains, weight or hardness, and shadows, wet spots and indoor light change colors. Trust your eyes too.</small></div></div>`;
 }
 
 /* =====================================================================
@@ -1305,23 +1305,23 @@ function aiIdle(){
   if (ai.mode === "local"){
     aiNote.textContent = !state.circle ? "Take or upload a photo and circle the rock first."
       : LOCAL.pipe ? "Ready. The free AI runs right on this device."
-      : "Ready. The free AI runs right on this device. The first time, it downloads about 150 MB (use Wi-Fi); after that it‚Äôs faster and works offline.";
+      : "Ready. The free AI runs right on this device. The first time, it downloads about 150 MB (use Wi-Fi); after that it’s faster and works offline.";
     return;
   }
   aiNote.textContent = !state.circle ? "Take or upload a photo and circle the rock first."
     : ai.search ? "Ready. The AI will look, search the web for references and double-check itself. It takes about 1 to 2 minutes."
-                : "Ready. The AI will look and double-check itself (web search isn‚Äôt available in this view). It takes about a minute.";
+                : "Ready. The AI will look and double-check itself (web search isn’t available in this view). It takes about a minute.";
 }
 function aiReset(){ if (ai.ctl) ai.ctl.abort(); aiOut.innerHTML = ""; aiSteps.hidden = true; aiIdle(); aiSync(); }
 function setStep(i){ [...aiSteps.children].forEach((li, j) => li.className = j < i ? "done" : j === i ? "on" : ""); }
 
 (async () => {
   if (!(window.claude && window.claude.use)){ ai.mode = "local"; ai.ok = true; aiIdle(); aiSync(); return; }   // GitHub / plain file: free on-device AI
-  aiNote.textContent = "Checking whether the AI is available‚Ä¶";
+  aiNote.textContent = "Checking whether the AI is available…";
   const fn = await window.claude.use("sample").catch(() => null);
-  if (!fn){ aiNote.textContent = "The AI detective isn‚Äôt available in this view. The clue matcher below still works."; return; }
+  if (!fn){ aiNote.textContent = "The AI detective isn’t available in this view. The clue matcher below still works."; return; }
   const lim = await fn.limits().catch(() => null);
-  if (!lim || !lim.images){ aiNote.textContent = "This view can‚Äôt send photos to the AI. The clue matcher below still works."; return; }
+  if (!lim || !lim.images){ aiNote.textContent = "This view can’t send photos to the AI. The clue matcher below still works."; return; }
   ai.fn = fn; ai.ok = true; ai.mode = "claude"; ai.search = !!lim.webSearch; aiIdle(); aiSync();
 })();
 
@@ -1385,17 +1385,17 @@ Give 1 to 4 items in agree and concerns, and up to 4 real sources you actually u
 function aiErr(code){
   return ({
     cancelled:"Stopped.",
-    not_granted:"The AI wasn‚Äôt allowed to run, so it‚Äôs turned off for now. The clue matcher below still works.",
-    sampling_disabled:"The AI isn‚Äôt available for this Claude account.",
-    images_unavailable:"This view can‚Äôt send photos to the AI.",
+    not_granted:"The AI wasn’t allowed to run, so it’s turned off for now. The clue matcher below still works.",
+    sampling_disabled:"The AI isn’t available for this Claude account.",
+    images_unavailable:"This view can’t send photos to the AI.",
     rate_limited:"The AI is busy, or your Claude usage limit was reached. Try again a bit later.",
     session_expired:"Please sign in to Claude again, then try once more.",
-    image_rejected:"That photo couldn‚Äôt be sent. Try a different photo.",
-    refused:"The AI couldn‚Äôt answer for this photo. Try a different photo.",
-    invalid_json:"The AI‚Äôs answer came back jumbled. Tap the button to try again.",
-    empty_completion:"The AI didn‚Äôt give an answer. Try again, maybe with a closer photo.",
-    local_load:"Couldn‚Äôt download the free AI. Check your internet connection (Wi-Fi is best) and try again.",
-    local_run:"The free AI couldn‚Äôt run on this device. Try closing other apps, or use a newer phone or a computer."
+    image_rejected:"That photo couldn’t be sent. Try a different photo.",
+    refused:"The AI couldn’t answer for this photo. Try a different photo.",
+    invalid_json:"The AI’s answer came back jumbled. Tap the button to try again.",
+    empty_completion:"The AI didn’t give an answer. Try again, maybe with a closer photo.",
+    local_load:"Couldn’t download the free AI. Check your internet connection (Wi-Fi is best) and try again.",
+    local_run:"The free AI couldn’t run on this device. Try closing other apps, or use a newer phone or a computer."
   })[code] || "Something went wrong reaching the AI. Tap the button to try again.";
 }
 
@@ -1406,7 +1406,7 @@ async function runAI(){
   const photoId = state.photoId;
   ai.busy = true; ai.ctl = new AbortController();
   aiOut.innerHTML = ""; aiSteps.hidden = false; setStep(0); aiSync();
-  aiNote.textContent = "Working‚Ä¶ this can take a minute or two. Claude may first ask you to allow this page to use it.";
+  aiNote.textContent = "Working… this can take a minute or two. Claude may first ask you to allow this page to use it.";
   let first = null, check = null, err = null;
   try{
     const img = await circledBlob();
@@ -1449,13 +1449,13 @@ function renderAI(a, chk, badge = "AI detective", footnote = ""){
   const final = (ok && str(chk.final_name)) || str(a.name) || "Unknown";
   let conf = (ok && str(chk.final_confidence)) || str(a.confidence); if (!["high","medium","low"].includes(conf)) conf = "low";
   let verdict = "";
-  if (chk && chk.failed) verdict = `<div class="verdict uncertain">‚ö† The double-check didn‚Äôt finish, so treat this answer with extra care.</div>`;
-  else if (ok && chk.verdict === "confirmed") verdict = `<div class="verdict confirmed">‚úì Double-checked: the second look agrees.</div>`;
-  else if (ok && chk.verdict === "changed") verdict = `<div class="verdict changed">‚Üª Double-check changed the answer from ‚Äú${esc(str(a.name))}‚Äù to ‚Äú${esc(final)}‚Äù.</div>`;
-  else if (ok) verdict = `<div class="verdict uncertain">? The double-check isn‚Äôt sure. ‚Äú${esc(final)}‚Äù is the best guess.</div>`;
+  if (chk && chk.failed) verdict = `<div class="verdict uncertain">⚠ The double-check didn’t finish, so treat this answer with extra care.</div>`;
+  else if (ok && chk.verdict === "confirmed") verdict = `<div class="verdict confirmed">✓ Double-checked: the second look agrees.</div>`;
+  else if (ok && chk.verdict === "changed") verdict = `<div class="verdict changed">↻ Double-check changed the answer from “${esc(str(a.name))}” to “${esc(final)}”.</div>`;
+  else if (ok) verdict = `<div class="verdict uncertain">? The double-check isn’t sure. “${esc(final)}” is the best guess.</div>`;
   const items = list => arr(list).map(x => `<li>${esc(str(x))}</li>`).join("");
   const alts = arr(a.alternatives).filter(x => x && typeof x === "object").map(x => `<li><b>${esc(str(x.name))}</b>: ${esc(str(x.how_to_tell))}</li>`).join("");
-  const notes = ok ? arr(chk.agree).map(x => `<li>‚úì ${esc(str(x))}</li>`).join("") + arr(chk.concerns).map(x => `<li>‚ö† ${esc(str(x))}</li>`).join("") : "";
+  const notes = ok ? arr(chk.agree).map(x => `<li>✓ ${esc(str(x))}</li>`).join("") + arr(chk.concerns).map(x => `<li>⚠ ${esc(str(x))}</li>`).join("") : "";
   const seen = new Set();
   const src = [...arr(a.sources), ...(ok ? arr(chk.sources) : [])]
     .filter(x => x && /^https:\/\//i.test(str(x.url)) && !seen.has(x.url) && seen.add(x.url)).slice(0, 8)
@@ -1464,24 +1464,24 @@ function renderAI(a, chk, badge = "AI detective", footnote = ""){
   const cat = str(a.category) || "identification";
   aiOut.innerHTML = `<div class="aicard">
     <div class="ahead">
-      <span class="badge">${esc(badge)} ¬∑ ${esc(cat)}</span>
+      <span class="badge">${esc(badge)} · ${esc(cat)}</span>
       <h3>${esc(final)}</h3>
       <span class="conf ${conf}">Confidence: ${conf}</span>
       ${verdict}
     </div>
     <div class="abody">
-      ${items(a.seen) ? `<h4>üëÄ What it saw</h4><ul>${items(a.seen)}</ul>` : ""}
-      ${items(a.why) ? `<h4>üîç Why it thinks so</h4><ul>${items(a.why)}</ul>` : ""}
-      ${alts ? `<h4>ü§î Could also be</h4><ul>${alts}</ul>` : ""}
-      ${notes ? `<h4>üîÅ Double-check notes</h4><ul>${notes}</ul>` : ""}
-      ${items(a.safe_checks) ? `<h4>üß™ Safe ways to check</h4><ul>${items(a.safe_checks)}</ul>` : ""}
+      ${items(a.seen) ? `<h4>👀 What it saw</h4><ul>${items(a.seen)}</ul>` : ""}
+      ${items(a.why) ? `<h4>🔍 Why it thinks so</h4><ul>${items(a.why)}</ul>` : ""}
+      ${alts ? `<h4>🤔 Could also be</h4><ul>${alts}</ul>` : ""}
+      ${notes ? `<h4>🔁 Double-check notes</h4><ul>${notes}</ul>` : ""}
+      ${items(a.safe_checks) ? `<h4>🧪 Safe ways to check</h4><ul>${items(a.safe_checks)}</ul>` : ""}
       ${ok && str(chk.best_next_step) ? `<p class="next"><b>Best way to be sure:</b> ${esc(str(chk.best_next_step))}</p>` : ""}
-      ${str(a.fun_fact) ? `<div class="fact"><h3>‚ú® Fun fact</h3><p>${esc(str(a.fun_fact))}</p></div>` : ""}
-      <div class="safe-note">‚ö†Ô∏è ${esc(str(a.safety) || "Don‚Äôt lick, hit or break it, and only do scratch, streak or acid tests with a trusted adult.")}</div>
-      ${m ? `<p style="margin-top:12px"><button type="button" class="btn ghost small" data-go="${m.id}">Open the ${esc(m.name)} card ‚Ä∫</button></p>` : ""}
-      ${src ? `<h4>üìö Sources it used</h4><ul class="sources">${src}</ul>` : ""}
+      ${str(a.fun_fact) ? `<div class="fact"><h3>✨ Fun fact</h3><p>${esc(str(a.fun_fact))}</p></div>` : ""}
+      <div class="safe-note">⚠️ ${esc(str(a.safety) || "Don’t lick, hit or break it, and only do scratch, streak or acid tests with a trusted adult.")}</div>
+      ${m ? `<p style="margin-top:12px"><button type="button" class="btn ghost small" data-go="${m.id}">Open the ${esc(m.name)} card ›</button></p>` : ""}
+      ${src ? `<h4>📚 Sources it used</h4><ul class="sources">${src}</ul>` : ""}
       ${footnote ? `<p class="note">${esc(footnote)}</p>` : ""}
-      <p class="disclaimer">AI answers can be wrong, and a photo can‚Äôt prove what something is made of. For anything valuable, ask a jeweler, gem lab, museum or rock club.</p>
+      <p class="disclaimer">AI answers can be wrong, and a photo can’t prove what something is made of. For anything valuable, ask a jeweler, gem lab, museum or rock club.</p>
     </div></div>`;
 }
 
@@ -1526,7 +1526,7 @@ function loadLocal(){
       if (!e || e.status !== "progress" || !e.file) return;
       files[e.file] = [e.loaded || 0, e.total || 0];
       let l = 0, t = 0; for (const k in files){ l += files[k][0]; t += files[k][1]; }
-      if (ai.busy && t) aiNote.textContent = `Downloading the free AI (first time only): ${Math.round(l / 1048576)} of ${Math.round(t / 1048576)} MB‚Ä¶`;
+      if (ai.busy && t) aiNote.textContent = `Downloading the free AI (first time only): ${Math.round(l / 1048576)} of ${Math.round(t / 1048576)} MB…`;
     };
     LOCAL.loading = import(TJS_URL)
       .then(m => m.pipeline("zero-shot-image-classification", CLIP_MODEL, {dtype:"q8", progress_callback:onProgress}))
@@ -1556,11 +1556,11 @@ function judge(p1, p2){
   const agree = [], concerns = [];
   if (t1 === t2) agree.push(`Both looks picked ${first.name}.`);
   else concerns.push(`The two looks disagreed: first ${byId[t1] ? byId[t1].name : "not a rock"}, then ${byId[t2] ? byId[t2].name : "not a rock"}.`);
-  if (clues){ const fit = scoreRock(F).p; if (fit >= .8) agree.push(`Your clues fit ${F.name} well.`); else if (fit < .5) concerns.push(`Your clues don‚Äôt fit ${F.name} very well.`); }
-  if (state.hint){ const cc = F.cc.color; if (cc.s.includes(state.hint.color) || cc.m.includes(state.hint.color)) agree.push(`The colors in your circle fit ${F.name}.`); else concerns.push(`The main color in your circle isn‚Äôt typical for ${F.name}.`); }
-  if (avg(fin) < .25) concerns.push("The AI wasn‚Äôt very sure: several rocks scored close together.");
+  if (clues){ const fit = scoreRock(F).p; if (fit >= .8) agree.push(`Your clues fit ${F.name} well.`); else if (fit < .5) concerns.push(`Your clues don’t fit ${F.name} very well.`); }
+  if (state.hint){ const cc = F.cc.color; if (cc.s.includes(state.hint.color) || cc.m.includes(state.hint.color)) agree.push(`The colors in your circle fit ${F.name}.`); else concerns.push(`The main color in your circle isn’t typical for ${F.name}.`); }
+  if (avg(fin) < .25) concerns.push("The AI wasn’t very sure: several rocks scored close together.");
   const gem = GEMS.includes(fin);
-  if (gem) concerns.push("A photo can‚Äôt tell a real gem from glass or a lab-made stone. A jeweler or gem lab can.");
+  if (gem) concerns.push("A photo can’t tell a real gem from glass or a lab-made stone. A jeweler or gem lab can.");
   const big = concerns.length - (gem ? 1 : 0);
   let conf = comb[fin] >= .55 && t1 === t2 && !big ? "high" : comb[fin] >= .3 ? "medium" : "low";
   if (gem && conf === "high") conf = "medium";
@@ -1576,7 +1576,7 @@ function judge(p1, p2){
           ...F.keys.slice(0, 3).map(k => `Check that you can see this: ${k}.`)],
     alternatives: order.slice(1, 4).map(id => ({name: byId[id].name, how_to_tell: tipFor(id)})),
     safe_checks: ["Look closely with a magnifying glass in daylight and compare with the key clues above.",
-                  "Feel whether it‚Äôs heavy or light for its size, and hold a fridge magnet near it.",
+                  "Feel whether it’s heavy or light for its size, and hold a fridge magnet near it.",
                   ...(SPARKLY.includes(fin) ? ["Breath fog test: breathe on it. Fog on a real diamond clears almost at once (but some look-alikes do this too)."] : [])],
     fun_fact: F.fact, safety: F.safe || ""
   };
@@ -1593,15 +1593,15 @@ async function runLocal(){
   aiOut.innerHTML = ""; aiSteps.hidden = false;
   setStepLabels(["Looking at your rock (free AI on this device)", "Double-checking with a second look and your clues"]);
   setStep(0); aiSync();
-  aiNote.textContent = LOCAL.pipe ? "Looking at your rock‚Ä¶" : "Getting the free AI ready‚Ä¶";
+  aiNote.textContent = LOCAL.pipe ? "Looking at your rock…" : "Getting the free AI ready…";
   let res = null, err = null;
   try{
     const clf = await race(loadLocal());
     const labels = LABELS.map(l => l.text), opts = {hypothesis_template:"a close-up photo of {}."};
-    aiNote.textContent = "Looking at your rock‚Ä¶";
+    aiNote.textContent = "Looking at your rock…";
     const run = async cv => { try{ return byRock(await clf(cv, labels, opts)); }catch(e){ console.error(e); throw {code:"local_run"}; } };
     const p1 = await race(run(circledCanvas(448)));
-    setStep(1); aiNote.textContent = "Double-checking with a second look‚Ä¶";
+    setStep(1); aiNote.textContent = "Double-checking with a second look…";
     const p2 = await race(run(circledCanvas(448, .8, true)));
     setStep(2);
     res = judge(p1, p2);
@@ -1610,10 +1610,10 @@ async function runLocal(){
   if (photoId !== state.photoId){ aiSync(); return; }
   if (err){ aiSteps.hidden = true; aiNote.textContent = aiErr(err.code); aiSync(); return; }
   if (res.none){
-    aiOut.innerHTML = `<div class="aicard"><div class="ahead"><span class="badge">Free on-device AI</span><h3>That doesn‚Äôt look like a rock</h3><span class="conf low">Try again</span></div>
+    aiOut.innerHTML = `<div class="aicard"><div class="ahead"><span class="badge">Free on-device AI</span><h3>That doesn’t look like a rock</h3><span class="conf low">Try again</span></div>
       <div class="abody"><p>The AI thinks the circle holds something other than a rock or gem. Take a closer photo and draw your loop around just the rock.</p></div></div>`;
   } else {
-    renderAI(res.a, res.chk, "Free on-device AI", "Researched from Rock Detective‚Äôs built-in rock guide. This free AI runs on your device and doesn‚Äôt search the web.");
+    renderAI(res.a, res.chk, "Free on-device AI", "Researched from Rock Detective’s built-in rock guide. This free AI runs on your device and doesn’t search the web.");
   }
   aiNote.textContent = "Done! Compare it with the clue matches below. A photo ID is always a best guess.";
   aiSync();
